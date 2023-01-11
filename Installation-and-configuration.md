@@ -44,18 +44,18 @@ https://play.google.com/store/apps/details?id=online.taxcore.pos&hl=en
 
    <div style="padding: 3px;background-color: orange;">
    <span><strong>NOTE:</strong><br> The copy-to-clipboard option can be used multiple times until you paste the copied link in the app.</span>
-</div>
-<br>
+  </div>
+  <br>
 
    ![image.png](https://user-images.githubusercontent.com/107615589/211805465-c2b3421f-2c35-484c-b11f-d2fd4c43fbcc.png)
 
-<div style="padding: 3px;background-color: orange;">
+  <div style="padding: 3px;background-color: orange;">
 
-<span><strong>NOTE:</strong><br> If you don't have screen lock protection (PIN, fingerprint...) set up on your device, the Android system will ask you to set it up when you download the PFX certificate. This is standard procedure for protecting the security of your private information.</span>
-</div>
-<br>
+  <span><strong>NOTE:</strong><br> If you don't have screen lock protection (PIN, fingerprint...) set up on your device, the Android system will ask you to set it up when you download the PFX certificate. This is standard procedure for protecting the security of your private information.</span>
+  </div>
+  <br>
 
-4. When you start the app, you will see the “Application not configured” message on the screen. to install the certificate you received in the notification:
+When you start the app, you will see the “Application not configured” message on the screen. To install the certificate you received in the notification:
 
    - tap **Configure now** 
 
