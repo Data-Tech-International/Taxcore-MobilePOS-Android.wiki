@@ -1,6 +1,4 @@
-Before you can start issuing receipts, you need to download TaxCore mobile POS app onto your handheld device (phone or tablet) from the following URL on Google Play: 
 
-https://play.google.com/store/apps/details?id=online.taxcore.pos&hl=en
 
 <div style="padding: 3px;background-color: lightblue;">
 
