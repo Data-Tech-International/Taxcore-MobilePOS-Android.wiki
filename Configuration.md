@@ -1,4 +1,5 @@
 
+# V-SDC or E-SDC service
 
 After you install the certificate(s), the application is connected to a V-SDC server by default. For that reason, the V-SDC server address is configured automatically from the certificate. 
 
@@ -117,3 +118,127 @@ Every time when you switch back to a V-SDC server, you will need to select the c
 <br>
 
 ![Connecting to VSDC - 11-62c7737a-5a99-4968-bfb7-8589ca859b9f](https://user-images.githubusercontent.com/107615589/211812811-37e2469f-3ea9-4060-90e7-bf8163fe09e6.jpeg)
+
+# Cashiers
+
+You can easily see the list of existing cashiers or add new cashiers by tapping on **Cashiers** in the **Settings** menu:
+
+![Connecting to VSDC - 13-f11188e0-36ad-4b93-8175-936bbb41ab4d](https://user-images.githubusercontent.com/107615589/211816724-5d708948-370c-4eb6-bf28-90c52ca5b959.jpeg)
+
+
+
+## Adding cashiers
+
+<div style="padding: 3px;background-color: lightblue;">
+
+<span><strong>NOTE:</strong><br> If you are configuring the application for the first time, there will not be any cashiers on the list.</span>
+</div>
+<br>
+
+You can start to add cashiers, by tapping **Add Cashier**.
+
+![Connecting to VSDC - 14-1436f943-3b03-4e82-8298-3c32e626a9a1](https://user-images.githubusercontent.com/107615589/211816958-c112cd92-07d6-43fe-a554-dd2f7d6ae3ef.jpeg)
+
+
+In the pop-up box, you need to provide the cashier's name and ID.
+
+
+![Connecting to VSDC - 15-70d9b2c1-aea0-4490-8505-f56301111612](https://user-images.githubusercontent.com/107615589/211817211-c2d25737-d10c-458f-a4e5-4be5ce28f27a.jpeg)
+
+
+
+After you press **Done**, you will see the cashier added.
+
+![Cashiers - 6-d6627159-b015-4555-bd7d-7ed5c990e3d1](https://user-images.githubusercontent.com/107615589/211817370-120bdf58-4a2c-4b17-a5a0-a861d5bf3fa3.jpeg)
+
+
+Follow the same steps for all other cashiers.
+
+## Switching the active cashier
+
+You can easily switch the current cashier by tapping on their names on the list.
+
+<div style="padding: 3px;background-color: orange;">
+
+<span><strong>NOTE:</strong><br> Only one cashier can active at a time. The option of switching active cashiers is used to keep track of cashiers' activity during their work shifts.</span>
+</div>
+<br>
+
+The currently active cashier will always be displayed when you enter the **Cashiers** section.
+
+![Cashiers - 6-63409984-85a6-4060-8ca1-4291ba0fb96a](https://user-images.githubusercontent.com/107615589/211817560-90bf4fe1-05fc-432c-ab7e-dabf203c9ac2.jpeg)
+
+
+
+To see the list of all cashiers, tap **View Cashiers**.
+
+![Connecting to VSDC - 16-edc8f01d-6e08-4af8-b3a8-f5fccec7b63c](https://user-images.githubusercontent.com/107615589/211817688-3e74f9c2-752a-4064-87dd-1f778c8ef691.jpeg)
+
+
+
+To switch the active cashier, all you need to do is to tap on their name in the list.
+
+![Cashiers - 7-2ffc08ce-4070-4d6e-938e-a64c2d63a510](https://user-images.githubusercontent.com/107615589/211817843-54bd1160-9250-4b28-bc57-148429d3baf6.jpeg)
+
+
+
+## Editing cashiers
+
+To edit an existing cashier, tap on ![Connecting to VSDC.png](/attachments/Connecting%20to%20VSDC-69b7228a-e567-4fd2-80cf-6b2150666014.png) icon below their name.
+
+![Connecting to VSDC - 17-e70fed29-1cfc-4710-ba10-6da5a0ce97b7](https://user-images.githubusercontent.com/107615589/211817989-6c304d62-331f-4955-adb5-fea237a0b02f.jpeg)
+
+
+You can then just update the information in the pop-up box and tap **Done**.
+
+![Connecting to VSDC - 19-94dd798b-08a6-477c-924c-1853537c7242](https://user-images.githubusercontent.com/107615589/211818137-e959e2b5-794e-4f23-884f-f312c52f4cd8.jpeg)
+
+
+
+## Deleting cashiers
+
+To delete an existing cashier, tap on ![Connecting to VSDC - 18.png](/attachments/Connecting%20to%20VSDC%20-%2018-d9a0bfe8-948a-45ce-92a4-6f339547a4fa.png) icon below their name.
+
+![Connecting to VSDC - 20-35354984-4600-4776-bf3e-13fd4e185a69](https://user-images.githubusercontent.com/107615589/211818485-c8138af5-f8b9-48b4-b799-619f9c2cd197.jpeg)
+
+
+
+Confirm the action by tapping **Delete** in the pop-up box.
+
+![Cashiers-63e59069-3a98-4281-96b8-43a57039479b](https://user-images.githubusercontent.com/107615589/211818915-7bcc2ef1-3896-48cb-a71e-f540d1a82dc6.jpeg)
+
+
+The **Success** message will appear on the screen.
+
+![Cashiers - 2-ba39bfc7-2816-4bff-8e33-74e1b6767c33](https://user-images.githubusercontent.com/107615589/211819026-1d946356-b66d-484b-a2cf-d8bf9c2154c9.jpeg)
+
+
+## Searching cashiers
+
+To search for a specific cashier from the list, tap on the search symbol in the top-right corner.
+
+![Cashiers - 3-acb675e8-d60f-462d-bac3-8783d6cea984](https://user-images.githubusercontent.com/107615589/211819164-48053d3c-8447-4aaa-891f-bb15d2d82cba.jpeg)
+
+
+The search results will adapt automatically as you type.
+
+![Cashiers - 4-5d507a37-2a46-4de0-a892-1e2761ae2379](https://user-images.githubusercontent.com/107615589/211819289-fbd49ee1-88c7-4d7f-be7b-aa203755355a.jpeg)
+
+
+Follow the same steps for all other cashiers.
+
+## Taxes
+
+
+The list of active taxes is configured automatically from the certificate and cannot be altered. To see the current list, open the **Settings** menu and choose **Taxes**.
+
+![Connecting to VSDC - 12-a1e43888-b940-469f-b794-7038abec448a](https://user-images.githubusercontent.com/107615589/211819907-f326e665-f7da-48bf-a522-b5f3e8884abf.jpeg)
+
+
+
+
+
+
+
+
+
