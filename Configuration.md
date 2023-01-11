@@ -227,7 +227,7 @@ The search results will adapt automatically as you type.
 
 Follow the same steps for all other cashiers.
 
-## Taxes
+# Taxes
 
 
 The list of active taxes is configured automatically from the certificate and cannot be altered. To see the current list, open the **Settings** menu and choose **Taxes**.
